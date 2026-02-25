@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src\Simulator.Rolando.Console\Simulator.Rolando.Console.csproj" Type="Classic C#" />
+    <Project Path="src\Simulator.Rolando.Libs\Simulator.Rolando.Libs.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
